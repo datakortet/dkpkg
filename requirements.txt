@@ -1,6 +1,6 @@
 invoke==3.0.3
 pytest-cov==7.1.0
-PyYAML==6.0.3
+PyYAML==6.0.4
 
 
 -e ../../dk-tasklib
